@@ -1,14 +1,14 @@
 {
-  "version": "1.0.39",
-  "tag": "v1.0.39",
-  "notes": "换启动图（PC 新版 1920x1080 splash）、弹幕分片异步排版（弹幕首次出现不再卡一帧）、媒体服务器支持账密登录（Emby/Jellyfin 可输用户名密码）。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.39",
+  "version": "1.0.40",
+  "tag": "v1.0.40",
+  "notes": "启动图全屏（手机横屏铺满无底色条、电视大屏铺满）、Emby 上首页（新媒体服务器进首页墙，可换服、有分类）、Jellyfin 也进墙、隐私加锁弹窗（Emby 页列新服务器、最后一行不再被盖住）、隐私弹窗深色主题。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.40",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.39.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.39/app-armeabi-v7a-release-1.0.39.apk",
-      "size": 99394252,
-      "sha256": "6b8cb94d52150e3a6976f0f6bd5243f9b5531cf14df8cee7edcc320f9b1436df"
+      "name": "app-armeabi-v7a-release-1.0.40.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.40/app-armeabi-v7a-release-1.0.40.apk",
+      "size": 99413200,
+      "sha256": "9213a6ad3021039f4c67afa7ded785adcddc916c9c046cc18aba145ac397eb89"
     }
   ]
 }

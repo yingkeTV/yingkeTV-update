@@ -1,14 +1,14 @@
 {
-  "version": "1.0.40",
-  "tag": "v1.0.40",
-  "notes": "启动图全屏（手机横屏铺满无底色条、电视大屏铺满）、Emby 上首页（新媒体服务器进首页墙，可换服、有分类）、Jellyfin 也进墙、隐私加锁弹窗（Emby 页列新服务器、最后一行不再被盖住）、隐私弹窗深色主题。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.40",
+  "version": "1.0.41",
+  "tag": "v1.0.41",
+  "notes": "Emby 首页重排（轮播回来、分类收起、只拉选定台、推荐/电影/电视剧三栏）、对齐订阅首页（当前源下拉菜单只列 Emby 台、继续观看栏）、片库点 Emby 只选不跳（卡片挂“当前”）、私密频道去重。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.41",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.40.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.40/app-armeabi-v7a-release-1.0.40.apk",
-      "size": 99413200,
-      "sha256": "9213a6ad3021039f4c67afa7ded785adcddc916c9c046cc18aba145ac397eb89"
+      "name": "app-armeabi-v7a-release-1.0.41.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.41/app-armeabi-v7a-release-1.0.41.apk",
+      "size": 99419872,
+      "sha256": "34a672296b67da53339035e3faaf9490d22df56efba7785039e499bf88037d4c"
     }
   ]
 }

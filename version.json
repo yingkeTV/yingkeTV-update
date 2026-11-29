@@ -1,14 +1,14 @@
 {
-  "version": "1.0.38",
-  "tag": "v1.0.38",
-  "notes": "播放线路按片记、详情页描边去掉、分类页大图（电视 10 列、手机 6 列）、分类页空结果自动重试 + 空态重试按钮。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.38",
+  "version": "1.0.39",
+  "tag": "v1.0.39",
+  "notes": "换启动图（PC 新版 1920x1080 splash）、弹幕分片异步排版（弹幕首次出现不再卡一帧）、媒体服务器支持账密登录（Emby/Jellyfin 可输用户名密码）。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.39",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.38.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.38/app-armeabi-v7a-release-1.0.38.apk",
-      "size": 99292320,
-      "sha256": "b06142c61853edc7c87d7858bc8c204991914e95fd71bd3ff5201abdc49b994b"
+      "name": "app-armeabi-v7a-release-1.0.39.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.39/app-armeabi-v7a-release-1.0.39.apk",
+      "size": 99394252,
+      "sha256": "6b8cb94d52150e3a6976f0f6bd5243f9b5531cf14df8cee7edcc320f9b1436df"
     }
   ]
 }

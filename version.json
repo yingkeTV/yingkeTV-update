@@ -1,14 +1,14 @@
 {
-  "version": "1.0.41",
-  "tag": "v1.0.41",
-  "notes": "Emby 首页重排（轮播回来、分类收起、只拉选定台、推荐/电影/电视剧三栏）、对齐订阅首页（当前源下拉菜单只列 Emby 台、继续观看栏）、片库点 Emby 只选不跳（卡片挂“当前”）、私密频道去重。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.41",
+  "version": "1.0.42",
+  "tag": "v1.0.42",
+  "notes": "新媒体服务器播不了修了（播前探活直连，不通改走 master.m3u8）、首页 Emby 胶囊去掉、片库选源选哪个就是哪个（Emby 点选直接生效，点站退 Emby 模式，当前态互斥）。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.42",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.41.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.41/app-armeabi-v7a-release-1.0.41.apk",
-      "size": 99419872,
-      "sha256": "34a672296b67da53339035e3faaf9490d22df56efba7785039e499bf88037d4c"
+      "name": "app-armeabi-v7a-release-1.0.42.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.42/app-armeabi-v7a-release-1.0.42.apk",
+      "size": 99422860,
+      "sha256": "3d0a0909e250baa68c504dcd0fbf4d09aeb03ff0fb6894496a66695c69764b9b"
     }
   ]
 }

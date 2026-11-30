@@ -1,14 +1,14 @@
 {
-  "version": "1.0.42",
-  "tag": "v1.0.42",
-  "notes": "新媒体服务器播不了修了（播前探活直连，不通改走 master.m3u8）、首页 Emby 胶囊去掉、片库选源选哪个就是哪个（Emby 点选直接生效，点站退 Emby 模式，当前态互斥）。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.42",
+  "version": "1.0.43",
+  "tag": "v1.0.43",
+  "notes": "Emby 新流改走 PlaybackInfo（404/403 修了）；播放一直转圈修（EXO 探流 5 秒改 10 秒，转圈显示切换文案）。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.43",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.42.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.42/app-armeabi-v7a-release-1.0.42.apk",
-      "size": 99422860,
-      "sha256": "3d0a0909e250baa68c504dcd0fbf4d09aeb03ff0fb6894496a66695c69764b9b"
+      "name": "app-armeabi-v7a-release-1.0.43.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.43/app-armeabi-v7a-release-1.0.43.apk",
+      "size": 99435432,
+      "sha256": "7d2b10d2862b737fe9a959beb1a2099e630cdf0b5da0aae4739b749b68284304"
     }
   ]
 }

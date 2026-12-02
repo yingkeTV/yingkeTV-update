@@ -1,14 +1,14 @@
 {
-  "version": "1.0.43",
-  "tag": "v1.0.43",
-  "notes": "Emby 新流改走 PlaybackInfo（404/403 修了）；播放一直转圈修（EXO 探流 5 秒改 10 秒，转圈显示切换文案）。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.43",
+  "version": "1.0.44",
+  "tag": "v1.0.44",
+  "notes": "18+ 屏蔽词全球扫漏第一轮 131 部；进度条加弹幕热力图；下集预加载不再要求自动播下一集开着；继续播放按站记忆（同片一张卡、换站走新站记录）。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.44",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.43.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.43/app-armeabi-v7a-release-1.0.43.apk",
-      "size": 99435432,
-      "sha256": "7d2b10d2862b737fe9a959beb1a2099e630cdf0b5da0aae4739b749b68284304"
+      "name": "app-armeabi-v7a-release-1.0.44.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.44/app-armeabi-v7a-release-1.0.44.apk",
+      "size": 99460804,
+      "sha256": "69a6bc1b4b64e43f1cc21731d5871e44ba35a87f0f911718eea5580e5f97709f"
     }
   ]
 }

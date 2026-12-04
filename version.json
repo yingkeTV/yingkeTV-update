@@ -1,14 +1,1 @@
-{
-  "version": "1.0.46",
-  "tag": "v1.0.46",
-  "notes": "直播台单左右导航、换站先到先切、继续观看顺序修复、18+ 屏蔽表补录 63 条。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.46",
-  "assets": [
-    {
-      "name": "app-armeabi-v7a-release-1.0.46.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.46/app-armeabi-v7a-release-1.0.46.apk",
-      "size": 99486996,
-      "sha256": "f9a0d873cf66305d52be89d8880c136cfc2c22c952a58028bf077fd8299ca671"
-    }
-  ]
-}
+{"assets": [{"browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.47/app-armeabi-v7a-release-1.0.47.apk", "name": "app-armeabi-v7a-release-1.0.47.apk", "sha256": "23c791291d32114cd719dc76409edafb97d12df17f98c19772db401ccecb6556", "size": 99499804}], "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.47", "notes": "/serve 清单改写（光影/奶酪分片走中继）、换站轮询顺序+首集探活、播失败自动试下一站、死链报错说人话、线路 chip 看清、按片记修复、入口优先落站、PY 蜘蛛底座补 self.net。", "tag": "v1.0.47", "version": "1.0.47"}

@@ -1,14 +1,14 @@
 {
-  "version": "1.0.45",
-  "tag": "v1.0.45",
-  "notes": "18+ 屏蔽词全球扫漏第二轮 599 部（屏蔽表 1996 条增至 3054 条）。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.45",
+  "version": "1.0.46",
+  "tag": "v1.0.46",
+  "notes": "直播台单左右导航、换站先到先切、继续观看顺序修复、18+ 屏蔽表补录 63 条。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.46",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.45.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.45/app-armeabi-v7a-release-1.0.45.apk",
-      "size": 99481536,
-      "sha256": "aa23ed186217cfffc30a18fd0758320b62ac5568aed47643ae61984fd55084c9"
+      "name": "app-armeabi-v7a-release-1.0.46.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.46/app-armeabi-v7a-release-1.0.46.apk",
+      "size": 99486996,
+      "sha256": "f9a0d873cf66305d52be89d8880c136cfc2c22c952a58028bf077fd8299ca671"
     }
   ]
 }

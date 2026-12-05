@@ -1,14 +1,14 @@
 {
-  "version": "1.0.48",
-  "tag": "v1.0.48",
-  "notes": "修复 /serve 参数遮蔽回归（serveText 的 baseUrl 参数改名 upstreamUrl）；JAR 更新改成 webTV 式严格 md5；playerContent 回空时补日志（bridgeFail/raw）。",
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.48",
+  "version": "1.0.49",
+  "tag": "v1.0.49",
+  "notes": "同步 APP 1.2.50 皮蛋修法一二四五：bytedance 直链放行、EXO 下 byteimg 图片拦截解除、8 秒无视频帧自动换线、/serve 格式提示。",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.49",
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.48.apk",
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.48/app-armeabi-v7a-release-1.0.48.apk",
-      "size": 99499812,
-      "sha256": "31fb6e6c06a14d8fcb83be30688aa6930e694fa1634d4fd69dc8d6fd42cd8113"
+      "name": "app-armeabi-v7a-release-1.0.49.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.49/app-armeabi-v7a-release-1.0.49.apk",
+      "size": 99502364,
+      "sha256": "4db2c4846729e08db02f63fc3ea8bee69af9a12900b286a5cd46a68ed40863ce"
     }
   ]
 }

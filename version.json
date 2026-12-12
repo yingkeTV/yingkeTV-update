@@ -1,21 +1,21 @@
 {
-  "version": "1.0.51",
+  "version": "1.0.52",
 
-  "tag": "v1.0.51",
+  "tag": "v1.0.52",
 
-  "notes": "正式接 fvp（内含 MDK，libmdk/libfvp 已进 v7a 包）；Android 上播放行为不变，EXO 仍是主力，MPV 暂留。",
+  "notes": "屏蔽表第三轮（222 关键词/3326 标题）；隐私频道总开关；一起看聊天修复+悬浮气泡；去广告补强+自动识别；扫码传 py；推送播放。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.51",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.52",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.51.apk",
+      "name": "app-armeabi-v7a-release-1.0.52.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.51/app-armeabi-v7a-release-1.0.51.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.52/app-armeabi-v7a-release-1.0.52.apk",
 
-      "size": 105084573,
+      "size": 105232809,
 
-      "sha256": "1fbdedf0a3b9a8e4cf26fb8308dea9da6c2a403f0cc1ec734eff50502b0b9c1e"
+      "sha256": "15a4eda3e86f0289e2028e860d0cba9b2ee463cd4bdbefe51faf575d4f80496a"
     }
   ]
 

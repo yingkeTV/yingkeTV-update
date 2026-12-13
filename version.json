@@ -1,21 +1,21 @@
 {
-  "version": "1.0.52",
+  "version": "1.0.53",
 
-  "tag": "v1.0.52",
+  "tag": "v1.0.53",
 
-  "notes": "屏蔽表第三轮（222 关键词/3326 标题）；隐私频道总开关；一起看聊天修复+悬浮气泡；去广告补强+自动识别；扫码传 py；推送播放。",
+  "notes": "18+ 词表整表对齐 PC（226 关键词/3391 标题，过滤默认开启）；特效弹幕样式（发光/爱心/徽章/气泡，默认发光三成，同屏上限 24）。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.52",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.53",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.52.apk",
+      "name": "app-armeabi-v7a-release-1.0.53.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.52/app-armeabi-v7a-release-1.0.52.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.53/app-armeabi-v7a-release-1.0.53.apk",
 
-      "size": 105232809,
+      "size": 105240269,
 
-      "sha256": "15a4eda3e86f0289e2028e860d0cba9b2ee463cd4bdbefe51faf575d4f80496a"
+      "sha256": "ccb1e05661a34063f11e183dc1fb244109e67936d08959d72f0d11355543fd13"
     }
   ]
 

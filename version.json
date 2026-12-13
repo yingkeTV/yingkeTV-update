@@ -1,21 +1,21 @@
 {
-  "version": "1.0.54",
+  "version": "1.0.55",
 
-  "tag": "v1.0.54",
+  "tag": "v1.0.55",
 
-  "notes": "弹幕屏蔽词框焦点修复；片库点播订阅补刷新入口；jar ABI 过滤（32 位盒子加载异 ABI .so 不闪退、跑不了的站提示走中继）。",
+  "notes": "弹幕滑杆焦点修复；弹幕降载（发光单层阴影、特效上限 12、整集排版抽稀）；机场直连规则+mux+手动选节点；顶栏设置连点 5 下解锁代理池。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.54",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.55",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.54.apk",
+      "name": "app-armeabi-v7a-release-1.0.55.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.54/app-armeabi-v7a-release-1.0.54.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.55/app-armeabi-v7a-release-1.0.55.apk",
 
-      "size": 105243061,
+      "size": 105258065,
 
-      "sha256": "ee838c6e39f2bf71368d99f8143bd961156415f73143697a723b7aa0c8fbdada"
+      "sha256": "68aa6a278aa5d2bedd0482fe59c1f1324c227bfee4a32250c6b9daa79365a48f"
     }
   ]
 

@@ -1,21 +1,21 @@
 {
-  "version": "1.0.55",
+  "version": "1.0.56",
 
-  "tag": "v1.0.55",
+  "tag": "v1.0.56",
 
-  "notes": "弹幕滑杆焦点修复；弹幕降载（发光单层阴影、特效上限 12、整集排版抽稀）；机场直连规则+mux+手动选节点；顶栏设置连点 5 下解锁代理池。",
+  "notes": "机场规则行与节点常显；播放器去掉听译；弹幕降载二档（阴影去模糊、特效上限 6、30fps 节流）；去广告第八级清单关键词清洗+自定义广告词；播放器自动识别广告按钮。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.55",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.56",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.55.apk",
+      "name": "app-armeabi-v7a-release-1.0.56.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.55/app-armeabi-v7a-release-1.0.55.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.56/app-armeabi-v7a-release-1.0.56.apk",
 
-      "size": 105258065,
+      "size": 105251721,
 
-      "sha256": "68aa6a278aa5d2bedd0482fe59c1f1324c227bfee4a32250c6b9daa79365a48f"
+      "sha256": "a26c9cb2f448689bc5224ade6f4c44a51335a8f4a6aa98a2ba699d260b06d24c"
     }
   ]
 

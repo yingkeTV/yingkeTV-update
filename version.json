@@ -1,21 +1,21 @@
 {
-  "version": "1.0.57",
+  "version": "1.0.58",
 
-  "tag": "v1.0.57",
+  "tag": "v1.0.58",
 
-  "notes": "去掉机场规则可见行；直播自定义 UA 修复。",
+  "notes": "直播控制栏左边缩小、右边横向滚动；选台分组焦点跟随、右键进频道列。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.57",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.58",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.57.apk",
+      "name": "app-armeabi-v7a-release-1.0.58.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.57/app-armeabi-v7a-release-1.0.57.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.58/app-armeabi-v7a-release-1.0.58.apk",
 
-      "size": 105225981,
+      "size": 105227393,
 
-      "sha256": "3bed0f9d911a9a0c76b77622323a0f02805167dbdcefb1ba3389796ea3eb2022"
+      "sha256": "d4ac454dff38cfbab895603505d360771a371aabe96778c7f9fc59fdd42d47a9"
     }
   ]
 

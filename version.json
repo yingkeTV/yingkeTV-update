@@ -1,21 +1,21 @@
 {
-  "version": "1.0.56",
+  "version": "1.0.57",
 
-  "tag": "v1.0.56",
+  "tag": "v1.0.57",
 
-  "notes": "机场规则行与节点常显；播放器去掉听译；弹幕降载二档（阴影去模糊、特效上限 6、30fps 节流）；去广告第八级清单关键词清洗+自定义广告词；播放器自动识别广告按钮。",
+  "notes": "去掉机场规则可见行；直播自定义 UA 修复。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.56",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.57",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.56.apk",
+      "name": "app-armeabi-v7a-release-1.0.57.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.56/app-armeabi-v7a-release-1.0.56.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.57/app-armeabi-v7a-release-1.0.57.apk",
 
-      "size": 105251721,
+      "size": 105225981,
 
-      "sha256": "a26c9cb2f448689bc5224ade6f4c44a51335a8f4a6aa98a2ba699d260b06d24c"
+      "sha256": "3bed0f9d911a9a0c76b77622323a0f02805167dbdcefb1ba3389796ea3eb2022"
     }
   ]
 

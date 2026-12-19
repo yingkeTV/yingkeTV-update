@@ -1,21 +1,21 @@
 {
-  "version": "1.0.58",
+  "version": "1.0.59",
 
-  "tag": "v1.0.58",
+  "tag": "v1.0.59",
 
-  "notes": "直播控制栏左边缩小、右边横向滚动；选台分组焦点跟随、右键进频道列。",
+  "notes": "添加直播源 UA 弹窗、修改订阅弹窗、推送播放弹窗遥控上下键修复。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.58",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.59",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.58.apk",
+      "name": "app-armeabi-v7a-release-1.0.59.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.58/app-armeabi-v7a-release-1.0.58.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.59/app-armeabi-v7a-release-1.0.59.apk",
 
-      "size": 105227393,
+      "size": 105227457,
 
-      "sha256": "d4ac454dff38cfbab895603505d360771a371aabe96778c7f9fc59fdd42d47a9"
+      "sha256": "fb86b36b829976de17219e35845528ba6e2cfcc3e36a2a05179c245467950b3f"
     }
   ]
 

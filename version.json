@@ -1,21 +1,21 @@
 {
-  "version": "1.0.59",
+  "version": "1.0.60",
 
-  "tag": "v1.0.59",
+  "tag": "v1.0.60",
 
-  "notes": "添加直播源 UA 弹窗、修改订阅弹窗、推送播放弹窗遥控上下键修复。",
+  "notes": "进度条焦点修复、图片缓存500MB、详情缓存一天+集数随时更新+手动刷新、详情大图高清。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.59",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.60",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.59.apk",
+      "name": "app-armeabi-v7a-release-1.0.60.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.59/app-armeabi-v7a-release-1.0.59.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.60/app-armeabi-v7a-release-1.0.60.apk",
 
-      "size": 105227457,
+      "size": 105312241,
 
-      "sha256": "fb86b36b829976de17219e35845528ba6e2cfcc3e36a2a05179c245467950b3f"
+      "sha256": "82131621a19f8050bb9f3df54bb5ea76d07822539193ca2a5f7c49878dc5023c"
     }
   ]
 

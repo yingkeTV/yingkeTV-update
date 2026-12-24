@@ -1,21 +1,21 @@
 {
-  "version": "1.0.60",
+  "version": "1.0.61",
 
-  "tag": "v1.0.60",
+  "tag": "v1.0.61",
 
-  "notes": "进度条焦点修复、图片缓存500MB、详情缓存一天+集数随时更新+手动刷新、详情大图高清。",
+  "notes": "首页轮播大图修复：出图快、直接高清不先模糊。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.60",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.61",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.60.apk",
+      "name": "app-armeabi-v7a-release-1.0.61.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.60/app-armeabi-v7a-release-1.0.60.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.61/app-armeabi-v7a-release-1.0.61.apk",
 
-      "size": 105312241,
+      "size": 105312321,
 
-      "sha256": "82131621a19f8050bb9f3df54bb5ea76d07822539193ca2a5f7c49878dc5023c"
+      "sha256": "84935c6f9bab166efbe7a3df3faaf7d85017c6a301dd36e483a45a0e36247d89"
     }
   ]
 

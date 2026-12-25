@@ -1,21 +1,21 @@
 {
-  "version": "1.0.61",
+  "version": "1.0.62",
 
-  "tag": "v1.0.61",
+  "tag": "v1.0.62",
 
-  "notes": "首页轮播大图修复：出图快、直接高清不先模糊。",
+  "notes": "播放防卡：回调节流、去广告/弹幕/EPG后台解析。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.61",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.62",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.61.apk",
+      "name": "app-armeabi-v7a-release-1.0.62.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.61/app-armeabi-v7a-release-1.0.61.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.62/app-armeabi-v7a-release-1.0.62.apk",
 
-      "size": 105312321,
+      "size": 105320401,
 
-      "sha256": "84935c6f9bab166efbe7a3df3faaf7d85017c6a301dd36e483a45a0e36247d89"
+      "sha256": "e22b937e2d7745e6ac2b20c51d3db4dddace58867bbf5edc86ff51b0c18db9d7"
     }
   ]
 

@@ -1,21 +1,21 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
 
-  "tag": "v1.0.63",
+  "tag": "v1.0.64",
 
-  "notes": "直播选台右键、广告词弹窗焦点、奶酪播放与搜索修复。",
+  "notes": "点直播先选台不直进播放器，退出播放器停留直播页。",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.63",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.0.64",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.0.63.apk",
+      "name": "app-armeabi-v7a-release-1.0.64.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.63/app-armeabi-v7a-release-1.0.63.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.0.64/app-armeabi-v7a-release-1.0.64.apk",
 
-      "size": 105333729,
+      "size": 105289353,
 
-      "sha256": "eb9a82d53bcbe1121e2e02afdfed18fc4cb6470141076cd4d6b13c3bacc89f3c"
+      "sha256": "d420771705ce036983c1c397e600f4a6caf752955a57090fb83b30c4dee1ae2a"
     }
   ]
 

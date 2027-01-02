@@ -1,21 +1,21 @@
 {
-  "version": "1.1.07",
+  "version": "1.1.08",
 
-  "tag": "v1.1.07",
+  "tag": "v1.1.08",
 
-  "notes": "1. 手动刷新订阅时重查无 md5 的 JAR\n2. 猫源 .js 直贴与带参数的 .md5 地址可导入\n3. 中继支持无后缀 HLS 清单，无后缀分片流式透传不卡顿\n4. 直播网页地址自动嗅探取流\n5. 安全与关于版本标识改为 leanback\n6. 更新说明改为数字编号、一行一条\n7. 去掉播中周期保存进度，只在暂停、退出、切集时保存",
+  "notes": "1. 同站同关键词搜索合并，不再重复排队等一分多钟\n2. 当前站首页优先打开，已切走站点的过期首页跳过\n3. 首页缓存先上屏，后台刷新替换",
 
-  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.1.07",
+  "html_url": "https://github.com/yingkeTV/yingkeTV-update/releases/tag/v1.1.08",
 
   "assets": [
     {
-      "name": "app-armeabi-v7a-release-1.1.07.apk",
+      "name": "app-armeabi-v7a-release-1.1.08.apk",
 
-      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.1.07/app-armeabi-v7a-release-1.1.07.apk",
+      "browser_download_url": "https://github.com/yingkeTV/yingkeTV-update/releases/download/v1.1.08/app-armeabi-v7a-release-1.1.08.apk",
 
-      "size": 105417909,
+      "size": 105425233,
 
-      "sha256": "1962081b879c1ce8235273c0604b749d698de4a709264c63af3b538b9b968317"
+      "sha256": "b5982171cf004be27fcc28dfb118d6225c15928fa2d0f96394639b5ce3fa0ce4"
     }
   ]
 
